@@ -1,0 +1,10 @@
+209M	/home/sultang
+194M	/home/sultang/snap
+193M	/home/sultang/snap/firefox/common
+193M	/home/sultang/snap/firefox
+111M	/home/sultang/snap/firefox/common/.mozilla/firefox
+111M	/home/sultang/snap/firefox/common/.mozilla
+110M	/home/sultang/snap/firefox/common/.mozilla/firefox/clj9rmdk.default
+83M	/home/sultang/snap/firefox/common/.cache
+81M	/home/sultang/snap/firefox/common/.cache/mozilla/firefox/clj9rmdk.default
+81M	/home/sultang/snap/firefox/common/.cache/mozilla/firefox
